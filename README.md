@@ -64,9 +64,20 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Kakao Corp. is the South Korean technology group behind KakaoTalk — the dominant mobile messenger in Korea — along with KakaoPay (payments), Kakao Bank (digital bank), KakaoMobility (taxi, navigation, parking), KakaoMap, Kakao Games, Kakao Entertainment (Melon, Kakao Webtoon, Daum), and KakaoCloud. Kakao runs its public developer platform at developers.kakao.com, exposing REST APIs for Kakao Login (OAuth 2.0), Kakao Sync, KakaoTalk Share / Message / Friend Picker / Channel, KakaoStory, KakaoNavi, KakaoMap, Local search, Daum Search, KakaoPay (PG / online easy-pay), and KoGPT generative AI. KakaoMobility and Kakao Enterprise / KakaoCloud each operate additional partner- facing developer surfaces.
+Kakao Corp. is the South Korean technology group behind
+KakaoTalk — the dominant mobile messenger in Korea — along with
+KakaoPay (payments), Kakao Bank (digital bank), KakaoMobility
+(taxi, navigation, parking), KakaoMap, Kakao Games, Kakao
+Entertainment (Melon, Kakao Webtoon, Daum), and KakaoCloud.
+Kakao runs its public developer platform at developers.kakao.com,
+exposing REST APIs for Kakao Login (OAuth 2.0), Kakao Sync,
+KakaoTalk Share / Message / Friend Picker / Channel, KakaoStory,
+KakaoNavi, KakaoMap, Local search, Daum Search, KakaoPay (PG /
+online easy-pay), and KoGPT generative AI. KakaoMobility and
+Kakao Enterprise / KakaoCloud each operate additional partner-
+facing developer surfaces.
 
-**Areas:** Messaging · Maps · Navigation · Payments · Search · South Korea · Identity · Authentication · KakaoTalk · LLM
+**Areas:** Messaging · Maps · Navigation · Payments · Search · South Korea · Identity · OAuth · Kakao Talk · LLM · Authentication
 
 ## Kakao on APIs.io
 
@@ -116,6 +127,21 @@ Postman and Open Collection request collections.
 - [Kakao Login REST OAuth Service Terms API](https://apis.io/collections/kakao/open-kakao-service-terms-api/)
 - [Kakao Login REST OAuth User API](https://apis.io/collections/kakao/open-kakao-user-api/)
 
+#### Overlays (4)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Kakao Oauth Api Phrasing Overlay](https://apis.io/overlays/kakao/kakao-oauth-api-phrasing-overlay/)
+- [Kakao Oidc Api Phrasing Overlay](https://apis.io/overlays/kakao/kakao-oidc-api-phrasing-overlay/)
+- [Kakao Service Terms Api Phrasing Overlay](https://apis.io/overlays/kakao/kakao-service-terms-api-phrasing-overlay/)
+- [Kakao User Api Phrasing Overlay](https://apis.io/overlays/kakao/kakao-user-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Kakao API Rules](https://apis.io/rules/kakao/kakao-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -147,22 +173,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.kakaocorp.com/)
 - [Documentation](https://developers.kakao.com/docs)
+- [Getting started](https://developers.kakao.com/docs/ko/rest-api/getting-started)
 - [Blog](https://tech.kakao.com/feed/)
 
 ## API Evangelist rating
 
-**Kin Score 25.6** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 27.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 67.0 |
-| Contract quality | 47.8 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Discoverability | 67.9 |
+| Contract quality | 54.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 19.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -185,8 +212,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.0** — Payments
+**Regulatory alignment 5.0** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/kakao/](https://apis.io/providers/kakao/).
 

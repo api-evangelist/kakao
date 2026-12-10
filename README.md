@@ -111,6 +111,12 @@ Everything profiled for Kakao is published on APIs.io rather than in this reposi
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Kakao Webhooks](https://apis.io/asyncapis/kakao/kakao-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
@@ -171,7 +177,7 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.kakaocorp.com/)
+- [Website](https://www.kakaocorp.com/page/)
 - [Documentation](https://developers.kakao.com/docs)
 - [Getting started](https://developers.kakao.com/docs/ko/rest-api/getting-started)
 - [Blog](https://tech.kakao.com/feed/)
